@@ -1,117 +1,166 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,45:123C69,100:7B2FF7&height=220&section=header&text=Ezhil%20Amuthavan&fontSize=42&fontColor=EAF4FF&animation=fadeIn&fontAlignY=36&desc=SOFTWARE%20DEVELOPMENT%20%7C%20AUTOMATION%20%7C%20DATA%20%7C%20CYBERSECURITY&descSize=13&descAlignY=58&descColor=8DEBFF" alt="Ezhil Amuthavan profile banner" />
+<img src="./assets/profile-banner.svg" alt="Ezhil Amuthavan — software, automation, data and cybersecurity" width="100%" />
 
-# Ezhil Amuthavan
+<br />
 
-**Software Developer · Automation Engineer · Data Analyst · Cybersecurity Learner**
+<img src="https://avatars.githubusercontent.com/u/113228563?v=4" width="116" alt="Ezhil Amuthavan's GitHub avatar" />
 
-[![Typing headline](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=900&color=67E8F9&center=true&vCenter=true&width=500&lines=Build+practical+solutions;Automate+the+repeatable;Analyze+data+with+purpose;Learn+security+through+hands-on+labs)](https://git.io/typing-svg)
+# EZHIL AMUTHAVAN
 
-[![GitHub](https://img.shields.io/badge/GitHub-Eazhil1913-111827?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eazhil1913)
-[![Repositories](https://img.shields.io/badge/Repositories-Browse%20my%20work-7C3AED?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eazhil1913?tab=repositories)
+### Software Developer · Automation Engineer · Data Analyst · Cybersecurity Learner
+
+[![Typing introduction](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=67E8F9&center=true&vCenter=true&width=620&lines=Building+practical+software;Automating+repetitive+work;Exploring+data+with+purpose;Learning+security+through+authorized+practice)](https://github.com/Eazhil1913)
+
+🟢 **OPEN TO OPPORTUNITIES**
+
+[**↗ GitHub Profile**](https://github.com/Eazhil1913) &nbsp; · &nbsp; [**⌘ Browse Repositories**](https://github.com/Eazhil1913?tab=repositories)
 
 </div>
 
+---
+
 ## About
+
+<img src="./assets/systems-illustration.svg" alt="Connected systems illustration" width="260" align="right" />
 
 I build practical software, automate repetitive work, explore data, and develop cybersecurity skills through authorized hands-on practice.
 
-My approach is simple: understand the problem, keep the solution clear, test it carefully, and improve it steadily.
+My approach is simple: understand the problem, keep the solution clear, test carefully, and continuously improve.
 
-## Focus
+<br clear="right" />
 
-| Software Development | Automation &amp; Analytics | Cybersecurity |
-|:---:|:---:|:---:|
-| Building useful applications and small tools | Creating scripts and workflows that save time | Learning networking and web security fundamentals |
-| Java, Python, JavaScript, HTML, and CSS | PowerShell, SQL, Excel, and Power BI | Kali Linux, Nmap, Burp Suite, and OWASP |
+---
 
-## Tech Stack
+## Technology Ecosystem
 
-**Languages**
+<p align="center"><sub>Tools and technologies I work with and continue to learn — grouped by area, not ranked by proficiency.</sub></p>
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=111827)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+### 01 / Programming
 
-**Web &amp; Data**
+<p align="center">
+<a href="https://www.java.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="56" alt="Java" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="56" alt="Python" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" width="56" alt="JavaScript" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="56" alt="SQL" /></a>
+<br /><sub>Java</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Python</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>JavaScript</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>SQL</sub>
+</p>
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=111827)
+### 02 / Frontend &amp; Backend
 
-**Security &amp; Tools**
+<p align="center">
+<a href="https://developer.mozilla.org/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="56" alt="HTML5" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://developer.mozilla.org/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" width="56" alt="CSS3" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://react.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" width="56" alt="React" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://nodejs.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" width="56" alt="Node.js" /></a>
+<br /><sub>HTML5</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>CSS3</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>React</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Node.js</sub>
+</p>
 
-![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat-square&logo=kalilinux&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111827)
-![Nmap](https://img.shields.io/badge/Nmap-4682B4?style=flat-square&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-FF6633?style=flat-square&logo=burpsuite&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+### 03 / Automation &amp; Data
 
-## Featured Projects
+<p align="center">
+<a href="https://learn.microsoft.com/powershell/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="56" alt="PowerShell" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.microsoft.com/microsoft-365/excel"><img src="./assets/excel-icon.svg" width="56" alt="Spreadsheet analysis" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.mysql.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="56" alt="MySQL" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.microsoft.com/power-platform/products/power-bi"><img src="./assets/powerbi-icon.svg" width="56" alt="Data visualization" /></a>
+<br /><sub>PowerShell</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Excel</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>MySQL</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Power BI</sub>
+</p>
+
+### 04 / Cybersecurity · Learning Tools
+
+<p align="center">
+<a href="https://www.kali.org/"><img src="https://cdn.simpleicons.org/kalilinux/557C94" width="56" alt="Kali Linux" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://nmap.org/"><img src="./assets/nmap-icon.svg" width="56" alt="Network scanning" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://portswigger.net/burp/communitydownload"><img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="56" alt="Burp Suite" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://owasp.org/"><img src="https://cdn.simpleicons.org/owasp/FFFFFF" width="56" alt="OWASP" /></a>
+<br /><sub>Kali Linux</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Nmap</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Burp Suite</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>OWASP</sub>
+</p>
+
+### 05 / Tools
+
+<p align="center">
+<a href="https://git-scm.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="56" alt="Git" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="56" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://code.visualstudio.com/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="56" alt="Visual Studio Code" /></a>&nbsp;&nbsp;&nbsp;
+<a href="https://www.linux.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="56" alt="Linux" /></a>
+<br /><sub>Git</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>GitHub</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>VS Code</sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<sub>Linux</sub>
+</p>
+
+---
+
+## Focus Areas
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eazhil1913/-workunit-dashboard">WorkUnit Dashboard Automation</a></h3>
-      <p>PowerShell automation that collects work-unit data and generates CSV dashboard reports.</p>
-      <p><strong>PowerShell</strong> · CSV · Windows file system</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eazhil1913/nmap-basic-scanning">Nmap Basic Scanning</a></h3>
-      <p>Beginner network scanning practice covering localhost and targeted port discovery.</p>
-      <p><strong>Nmap</strong> · Networking · Kali Linux / Windows</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eazhil1913/burp-suite-basics">Burp Suite Basics</a></h3>
-      <p>Hands-on HTTP interception and request analysis practice in an authorized environment.</p>
-      <p><strong>Burp Suite</strong> · HTTP · Web traffic analysis</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Eazhil1913?tab=repositories">Explore More Projects</a></h3>
-      <p>Browse repositories covering web development, automation, learning exercises, and security practice.</p>
-      <p><strong>View all repositories →</strong></p>
-    </td>
-  </tr>
+<tr>
+<td align="center" width="33%">
+<img src="./assets/software-card.svg" alt="01 — Software Development" width="100%" />
+<p>Building useful applications and practical tools.</p>
+</td>
+<td align="center" width="33%">
+<img src="./assets/automation-card.svg" alt="02 — Automation and Analytics" width="100%" />
+<p>Creating scripts and workflows that save time.</p>
+</td>
+<td align="center" width="33%">
+<img src="./assets/security-card.svg" alt="03 — Cybersecurity" width="100%" />
+<p>Exploring networking, web security and authorized security testing.</p>
+</td>
+</tr>
 </table>
 
-## What I'm Learning
+---
 
-- Linux administration and networking fundamentals
-- TCP/IP, DNS, ports, and traffic analysis
-- Network and web application security
-- OWASP Top 10 concepts and secure coding
-- Practical automation with Python and PowerShell
-- SQL and data reporting with Excel and Power BI
+## Selected Projects
+
+<table>
+<tr>
+<td valign="top" width="33%">
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" width="48" alt="PowerShell" />
+<h3><a href="https://github.com/Eazhil1913/-workunit-dashboard">▣ WorkUnit Dashboard</a></h3>
+<p>PowerShell script that checks server files against an employee ID and date, then creates a CSV report.</p>
+<p><code>PowerShell</code> <code>CSV</code> <code>Windows</code></p>
+</td>
+<td valign="top" width="33%">
+<img src="./assets/nmap-icon.svg" width="48" alt="Network scanning" />
+<h3><a href="https://github.com/Eazhil1913/nmap-basic-scanning">◉ Nmap Basic Scanning</a></h3>
+<p>Beginner practice exploring localhost and basic port scanning with Nmap.</p>
+<p><code>Nmap</code> <code>Networking</code> <code>Lab practice</code></p>
+</td>
+<td valign="top" width="33%">
+<img src="https://cdn.simpleicons.org/burpsuite/FF6633" width="48" alt="Burp Suite" />
+<h3><a href="https://github.com/Eazhil1913/burp-suite-basics">◇ Burp Suite Basics</a></h3>
+<p>Beginner exercises intercepting and reviewing HTTP requests with Burp Suite Community Edition.</p>
+<p><code>Burp Suite</code> <code>HTTP</code> <code>Authorized practice</code></p>
+</td>
+</tr>
+</table>
+
+[Browse all public repositories →](https://github.com/Eazhil1913?tab=repositories)
+
+---
 
 ## GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Eazhil1913&show_icons=true&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=DCE7F5&icon_color=A78BFA&rank_icon=github" height="165" alt="GitHub statistics for Eazhil1913" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eazhil1913&layout=compact&hide_border=true&bg_color=0B1020&title_color=67E8F9&text_color=DCE7F5&langs_count=6" height="165" alt="Top languages used by Eazhil1913" />
+[![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2FEazhil1913&query=%24.public_repos&label=PUBLIC%20REPOSITORIES&color=111827&labelColor=080B14&style=for-the-badge)](https://github.com/Eazhil1913?tab=repositories)
 
-<img src="https://streak-stats.demolab.com?user=Eazhil1913&theme=tokyonight&hide_border=true&background=0B1020&ring=67E8F9&fire=A78BFA&currStreakLabel=67E8F9" height="165" alt="GitHub contribution streak for Eazhil1913" />
+<img src="https://github-readme-stats.vercel.app/api?username=Eazhil1913&show_icons=true&hide_border=true&bg_color=080B14&title_color=67E8F9&text_color=DCE7F5&icon_color=A78BFA&rank_icon=github" height="170" alt="Live GitHub profile statistics for Eazhil1913" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eazhil1913&layout=compact&hide_border=true&bg_color=080B14&title_color=67E8F9&text_color=DCE7F5&langs_count=6" height="170" alt="Languages represented in public repositories for Eazhil1913" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Eazhil1913&bg_color=0B1020&color=DCE7F5&line=67E8F9&point=A78BFA&area=true&hide_border=true" alt="GitHub contribution activity graph for Eazhil1913" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Eazhil1913&bg_color=080B14&color=DCE7F5&line=67E8F9&point=A78BFA&area=true&hide_border=true" width="100%" alt="GitHub contribution activity graph for Eazhil1913" />
+
+<img src="https://github-profile-trophy.vercel.app/?username=Eazhil1913&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1&column=6" width="100%" alt="GitHub trophies for Eazhil1913, if earned" />
 
 </div>
 
-## Connect
-
-- **GitHub:** [github.com/Eazhil1913](https://github.com/Eazhil1913)
+---
 
 <div align="center">
 
-*Build thoughtfully. Automate the repeatable. Learn continuously. Secure by design.*
+### Building. Learning. Automating. Securing.
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,55:123C69,100:0B1020&height=100&section=footer" alt="" />
+[GitHub profile](https://github.com/Eazhil1913) &nbsp; · &nbsp; [Explore repositories](https://github.com/Eazhil1913?tab=repositories)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7B2FF7,55:123C69,100:080B14&height=90&section=footer" alt="" width="100%" />
 
 </div>

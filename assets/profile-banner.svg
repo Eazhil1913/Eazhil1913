@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Ezhil Amuthavan — developer profile banner</title>
+  <desc id="desc">A dark blue and violet technology dashboard with connected nodes and a glowing central interface.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080B14"/>
+      <stop offset=".58" stop-color="#10152B"/>
+      <stop offset="1" stop-color="#17102D"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#22D3EE" stop-opacity=".85"/>
+      <stop offset=".52" stop-color="#536DFF" stop-opacity=".35"/>
+      <stop offset="1" stop-color="#C084FC" stop-opacity=".8"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#4F46E5" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#4F46E5" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#90A4FF" stroke-opacity=".07"/>
+    </pattern>
+    <filter id="softGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="7" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1200" height="360" rx="26" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="26" fill="url(#grid)"/>
+  <ellipse cx="850" cy="170" rx="410" ry="280" fill="url(#glow)"/>
+  <path d="M0 292 130 225l95 40 122-111 100 48 110-88M675 349l85-90 105 18 115-122 115 24" fill="none" stroke="url(#edge)" stroke-width="2" opacity=".65"/>
+  <g fill="#72E6FF" filter="url(#softGlow)">
+    <circle cx="130" cy="225" r="4"/><circle cx="347" cy="154" r="4"/>
+    <circle cx="547" cy="114" r="4"/><circle cx="760" cy="259" r="4"/>
+    <circle cx="980" cy="155" r="4"/><circle cx="1095" cy="179" r="4"/>
+  </g>
+  <g fill="none" stroke="url(#edge)" opacity=".72">
+    <circle cx="1020" cy="89" r="91"/><circle cx="1020" cy="89" r="119" stroke-dasharray="3 10"/>
+    <circle cx="1020" cy="89" r="61" stroke-dasharray="2 8"/>
+  </g>
+  <g transform="translate(832 42)" opacity=".95">
+    <rect x="0" y="0" width="248" height="148" rx="16" fill="#0B1020" fill-opacity=".72" stroke="url(#edge)"/>
+    <path d="M20 31h208" stroke="#8AA5FF" stroke-opacity=".25"/>
+    <circle cx="21" cy="17" r="3" fill="#FB7185"/><circle cx="33" cy="17" r="3" fill="#FBBF24"/><circle cx="45" cy="17" r="3" fill="#34D399"/>
+    <path d="m30 69 14 12-14 12m26 0h35m-61 24h119m-119 12h74" fill="none" stroke="#67E8F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+    <rect x="148" y="58" width="76" height="64" rx="10" fill="#192044" stroke="#A78BFA" stroke-opacity=".65"/>
+    <path d="M163 105V88m15 17V75m15 30V94m15 11V66" stroke="#9D8BFF" stroke-width="6" stroke-linecap="round"/>
+  </g>
+  <text x="78" y="108" fill="#67E8F9" font-family="monospace" font-size="16" letter-spacing="5">ENGINEERING • AUTOMATION • SECURITY</text>
+  <text x="74" y="181" fill="#F8FAFC" font-family="Arial, Helvetica, sans-serif" font-size="54" font-weight="700" letter-spacing="1">EZHIL AMUTHAVAN</text>
+  <text x="78" y="224" fill="#B7C3D7" font-family="Arial, Helvetica, sans-serif" font-size="21">Practical software. Clear solutions. Continuous learning.</text>
+  <rect x="78" y="262" width="164" height="36" rx="18" fill="#10261F" stroke="#34D399" stroke-opacity=".7"/>
+  <circle cx="98" cy="280" r="5" fill="#34D399"/>
+  <text x="112" y="285" fill="#A7F3D0" font-family="monospace" font-size="12" letter-spacing="1">BUILD • LEARN • SHIP</text>
+</svg>

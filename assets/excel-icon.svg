@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Spreadsheet icon</title>
+  <rect x="8" y="5" width="43" height="54" rx="7" fill="#0F3B2E" stroke="#42BE8A" stroke-width="2"/>
+  <path d="M27 5h17a7 7 0 0 1 7 7v9H27z" fill="#21A366"/>
+  <path d="M16 28h27M16 38h27M16 48h27M25 25v27m9-27v27" stroke="#87E0B8" stroke-opacity=".8" stroke-width="2"/>
+  <path d="m8 20 24 4v26L8 54z" fill="#107C41" stroke="#42BE8A" stroke-width="2"/>
+  <path d="m15 31 9 13m0-13-9 13" stroke="#F0FFF8" stroke-width="3" stroke-linecap="round"/>
+</svg>

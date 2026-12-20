@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+  <title id="title">02 — Automation and Analytics</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1D30"/><stop offset="1" stop-color="#102B2C"/></linearGradient><linearGradient id="glow"><stop stop-color="#34D399"/><stop offset="1" stop-color="#22D3EE"/></linearGradient></defs>
+  <rect x="2" y="2" width="356" height="146" rx="20" fill="url(#bg)" stroke="url(#glow)" stroke-opacity=".75"/>
+  <circle cx="287" cy="76" r="55" fill="#10B981" opacity=".12"/>
+  <path d="M250 100V83h14v17m8 0V64h14v36m8 0V47h14v53" fill="#163B42" stroke="#6EE7B7" stroke-width="2" stroke-linejoin="round"/>
+  <path d="m250 71 21-15 17 2 24-19" fill="none" stroke="#67E8F9" stroke-width="2"/>
+  <circle cx="250" cy="71" r="3" fill="#67E8F9"/><circle cx="271" cy="56" r="3" fill="#67E8F9"/><circle cx="288" cy="58" r="3" fill="#67E8F9"/><circle cx="312" cy="39" r="3" fill="#67E8F9"/>
+  <text x="25" y="57" fill="#6EE7B7" font-family="monospace" font-size="13" letter-spacing="2">02 / OPTIMIZE</text>
+  <text x="25" y="89" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">AUTOMATION</text>
+  <text x="25" y="116" fill="#A5F3FC" font-family="Arial, sans-serif" font-size="16">&amp; Analytics</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+  <title id="title">01 — Software Development</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101B35"/><stop offset="1" stop-color="#1C1740"/></linearGradient><linearGradient id="glow"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#818CF8"/></linearGradient></defs>
+  <rect x="2" y="2" width="356" height="146" rx="20" fill="url(#bg)" stroke="url(#glow)" stroke-opacity=".75"/>
+  <circle cx="287" cy="76" r="55" fill="#4F46E5" opacity=".12"/>
+  <rect x="250" y="37" width="78" height="62" rx="10" fill="#0B1020" stroke="#67E8F9" stroke-opacity=".8"/>
+  <path d="M260 52h58m-50 13 8 7-8 7m16 0h19" fill="none" stroke="#67E8F9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M264 106h50m-39 0 5 9h28l5-9" fill="#26305D" stroke="#A78BFA" stroke-opacity=".8"/>
+  <text x="25" y="57" fill="#67E8F9" font-family="monospace" font-size="13" letter-spacing="2">01 / BUILD</text>
+  <text x="25" y="89" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">SOFTWARE</text>
+  <text x="25" y="116" fill="#C4B5FD" font-family="Arial, sans-serif" font-size="16">Development</text>
+</svg>

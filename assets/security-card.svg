@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="150" viewBox="0 0 360 150" role="img" aria-labelledby="title">
+  <title id="title">03 — Cybersecurity</title>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#20152E"/><stop offset="1" stop-color="#24172A"/></linearGradient><linearGradient id="glow"><stop stop-color="#FB7185"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+  <rect x="2" y="2" width="356" height="146" rx="20" fill="url(#bg)" stroke="url(#glow)" stroke-opacity=".75"/>
+  <circle cx="287" cy="76" r="55" fill="#DB2777" opacity=".11"/>
+  <path d="M287 35 326 50v29c0 25-18 40-39 49-21-9-39-24-39-49V50z" fill="#251C3E" stroke="#C4B5FD" stroke-width="2"/>
+  <path d="M287 48 315 59v20c0 17-12 28-28 36-16-8-28-19-28-36V59z" fill="none" stroke="#FB7185" stroke-opacity=".8"/>
+  <path d="m275 78 8 8 16-18" fill="none" stroke="#67E8F9" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="25" y="57" fill="#FDA4AF" font-family="monospace" font-size="13" letter-spacing="2">03 / SECURE</text>
+  <text x="25" y="89" fill="#F8FAFC" font-family="Arial, sans-serif" font-size="22" font-weight="700">CYBERSECURITY</text>
+  <text x="25" y="116" fill="#C4B5FD" font-family="Arial, sans-serif" font-size="16">Authorized practice</text>
+</svg>

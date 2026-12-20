@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="230" viewBox="0 0 320 230" role="img" aria-labelledby="title">
+  <title id="title">Connected systems illustration</title>
+  <defs>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111A35"/><stop offset="1" stop-color="#17102D"/></linearGradient>
+    <linearGradient id="stroke" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+  </defs>
+  <rect x="14" y="12" width="292" height="206" rx="24" fill="url(#panel)" stroke="url(#stroke)" stroke-opacity=".55"/>
+  <path d="M78 77 145 52 231 83M78 77v82l67 28 86-28V83m-86-31v135" fill="none" stroke="#67E8F9" stroke-opacity=".35" stroke-width="2"/>
+  <path d="m145 81 42-16 42 17-42 17z" fill="#28396D" stroke="#67E8F9" stroke-opacity=".8"/>
+  <path d="M145 99 187 116v47l-42-17z" fill="#172857" stroke="#67E8F9" stroke-opacity=".55"/>
+  <path d="m187 116 42-17v47l-42 17z" fill="#31215C" stroke="#A78BFA" stroke-opacity=".65"/>
+  <rect x="45" y="48" width="48" height="40" rx="10" fill="#0B1020" stroke="#A78BFA"/>
+  <path d="M57 69h23m-23-8h14" stroke="#C4B5FD" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="77" cy="159" r="19" fill="#0B1020" stroke="#22D3EE"/>
+  <path d="M70 159h14m-7-7v14" stroke="#67E8F9" stroke-width="3" stroke-linecap="round"/>
+  <rect x="226" y="48" width="46" height="40" rx="10" fill="#0B1020" stroke="#34D399"/>
+  <path d="M238 74V63m8 11V57m8 17V66" stroke="#6EE7B7" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="242" cy="159" r="19" fill="#0B1020" stroke="#FB7185"/>
+  <path d="M242 149 252 153v8c0 6-5 10-10 12-5-2-10-6-10-12v-8z" fill="none" stroke="#FDA4AF" stroke-width="2"/>
+</svg>
