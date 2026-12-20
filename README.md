@@ -1,20 +1,16 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" alt="Ezhil Amuthavan — software, automation, data and cybersecurity" width="100%" />
+<img src="./assets/premium-hero.svg" alt="Ezhil Amuthavan" width="100%" />
+
+<img src="./assets/animated-introduction.svg" alt="Building something extraordinary. Exploring technology and innovation. Creating, experimenting and improving. Turning ideas into reality. Always learning something new." width="760" />
 
 <br />
 
-<img src="https://avatars.githubusercontent.com/u/113228563?v=4" width="116" alt="Ezhil Amuthavan's GitHub avatar" />
-
-# EZHIL AMUTHAVAN
-
-### Software Developer · Automation Engineer · Data Analyst · Cybersecurity Learner
-
-[![Typing introduction](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=850&color=67E8F9&center=true&vCenter=true&width=620&lines=Building+practical+software;Automating+repetitive+work;Exploring+data+with+purpose;Learning+security+through+authorized+practice)](https://github.com/Eazhil1913)
-
-🟢 **OPEN TO OPPORTUNITIES**
-
-[**↗ GitHub Profile**](https://github.com/Eazhil1913) &nbsp; · &nbsp; [**⌘ Browse Repositories**](https://github.com/Eazhil1913?tab=repositories)
+<a href="https://github.com/Eazhil1913"><b>Explore GitHub</b></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Eazhil1913?tab=repositories"><b>View Repositories</b></a>
+&nbsp;&nbsp;&nbsp;
+<a href="https://github.com/Eazhil1913"><b>Connect</b></a>
 
 </div>
 

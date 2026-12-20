@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="72" viewBox="0 0 760 72" role="img" aria-labelledby="title desc">
+  <title id="title">Animated introduction</title>
+  <desc id="desc">A sequence of five animated introduction statements.</desc>
+  <defs>
+    <linearGradient id="text" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#67E8F9"/>
+      <stop offset=".65" stop-color="#93C5FD"/>
+      <stop offset="1" stop-color="#C4B5FD"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="72" rx="18" fill="#0B1020" fill-opacity=".82" stroke="#7DD3FC" stroke-opacity=".14"/>
+  <circle cx="28" cy="36" r="4" fill="#22D3EE"/>
+  <g text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" fill="url(#text)">
+    <text x="398" y="43" opacity="0">Building something extraordinary.
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.20;.22" dur="16s" begin="0s" repeatCount="indefinite"/>
+    </text>
+    <text x="398" y="43" opacity="0">Exploring technology and innovation.
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.20;.22" dur="16s" begin="3.2s" repeatCount="indefinite"/>
+    </text>
+    <text x="398" y="43" opacity="0">Creating, experimenting and improving.
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.20;.22" dur="16s" begin="6.4s" repeatCount="indefinite"/>
+    </text>
+    <text x="398" y="43" opacity="0">Turning ideas into reality.
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.20;.22" dur="16s" begin="9.6s" repeatCount="indefinite"/>
+    </text>
+    <text x="398" y="43" opacity="0">Always learning something new.
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.06;.20;.22" dur="16s" begin="12.8s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
